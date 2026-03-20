@@ -1,0 +1,16 @@
+.DS_Store
+.env
+*.env
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+first_rag_agent/chroma_db/
+first_rag_agent/chroma_code_db/
+first_rag_agent/chroma_langchain_db/
+input_zhwiki.txt
+v2.py.zip
